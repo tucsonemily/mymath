@@ -1,2 +1,2 @@
 # mymath
-my_,atj
+my math
